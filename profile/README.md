@@ -13,14 +13,18 @@ packages are missing or several releases behind, such as CI runners and minimal 
 
 ## 🛠️ Our builds
 
-| Tool | Repository | Image |
-| --- | --- | --- |
-| **Skopeo** | [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) | `ghcr.io/podman-container-tools-community/skopeo` |
-| **Buildah** | [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) | `ghcr.io/podman-container-tools-community/buildah` |
-| **Podman** | [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) | `ghcr.io/podman-container-tools-community/podman` |
+| Tool | Repository | Image | Stars |
+| --- | --- | --- | --- |
+| **Skopeo** | [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) | `ghcr.io/podman-container-tools-community/skopeo` | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/skopeo?style=social)](https://github.com/podman-container-tools-community/skopeo) |
+| **Buildah** | [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) | `ghcr.io/podman-container-tools-community/buildah` | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/buildah?style=social)](https://github.com/podman-container-tools-community/buildah) |
+| **Podman** | [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) | `ghcr.io/podman-container-tools-community/podman` | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/podman?style=social)](https://github.com/podman-container-tools-community/podman) |
+| **APT and RPM** | [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) | - | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/distribution?style=social)](https://github.com/podman-container-tools-community/distribution) |
 
 Each repository's README has install instructions, the supported platforms and the known
-limitations of the static builds.
+limitations of the static builds. To install with apt, dnf or zypper, add the repositories from
+[distribution](https://github.com/podman-container-tools-community/distribution).
+
+Like what we do? A ⭐ on the repositories you use helps others find these builds.
 
 ## 🔐 Trust model
 
