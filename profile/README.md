@@ -9,7 +9,8 @@ We publish **static binaries, packages and container images** of
 [Podman](https://github.com/podman-container-tools/podman),
 [Buildah](https://github.com/podman-container-tools/buildah) and
 [Skopeo](https://github.com/podman-container-tools/skopeo) for environments where distribution
-packages are missing or several releases behind, such as CI runners and minimal hosts.
+packages are missing or several releases behind, such as CI runners and minimal hosts, and
+packages of the netavark, aardvark-dns and containers-common releases that Podman 6 needs.
 
 ## 🛠️ Our builds
 
@@ -18,10 +19,13 @@ packages are missing or several releases behind, such as CI runners and minimal 
 | **Skopeo** | [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) | `ghcr.io/podman-container-tools-community/skopeo` | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/skopeo?style=social)](https://github.com/podman-container-tools-community/skopeo) |
 | **Buildah** | [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) | `ghcr.io/podman-container-tools-community/buildah` | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/buildah?style=social)](https://github.com/podman-container-tools-community/buildah) |
 | **Podman** | [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) | `ghcr.io/podman-container-tools-community/podman` | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/podman?style=social)](https://github.com/podman-container-tools-community/podman) |
+| **netavark** | [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) | - | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/netavark?style=social)](https://github.com/podman-container-tools-community/netavark) |
+| **aardvark-dns** | [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) | - | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/aardvark-dns?style=social)](https://github.com/podman-container-tools-community/aardvark-dns) |
+| **containers-common** | [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) | - | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/containers-common?style=social)](https://github.com/podman-container-tools-community/containers-common) |
 | **APT and RPM** | [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) | - | [![Star](https://img.shields.io/github/stars/podman-container-tools-community/distribution?style=social)](https://github.com/podman-container-tools-community/distribution) |
 
 Each repository's README has install instructions, the supported platforms and the known
-limitations of the static builds. To install with apt, dnf or zypper, add the repositories from
+limitations of the static builds. To install with apt, dnf or zypper, add the repository from
 [distribution](https://github.com/podman-container-tools-community/distribution).
 
 Like what we do? A ⭐ on the repositories you use helps others find these builds.
