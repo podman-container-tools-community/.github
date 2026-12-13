@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > This is **not** the official [Podman Container Tools](https://github.com/podman-container-tools) project.
-> It is an independent, community-run effort that repackages unmodified upstream releases.
+> It is an independent, community-run effort that builds and packages upstream releases.
 > It is not affiliated with, endorsed by, or supported by the upstream maintainers.
 
 We publish **static binaries, packages and container images** of
@@ -32,16 +32,22 @@ Like what we do? A ⭐ on the repositories you use helps others find these build
 
 ## 🔐 Trust model
 
-Our repositories contain **only build configuration**. Nothing in them can change what is compiled.
+Our repositories contain **only build configuration**.
 
-- **Upstream source only.** Each release is built from the upstream release tag, fetched from the
-  Go module proxy and verified against the Go checksum database (`sum.golang.org`) with
-  [goreleaser verifiable builds](https://goreleaser.com/customization/builds/verifiable_builds/).
+- **Upstream source only.** Podman, Buildah and Skopeo are built from the upstream release tag,
+  fetched from the Go module proxy and verified against the Go checksum database
+  (`sum.golang.org`) with
+  [goreleaser verifiable builds](https://goreleaser.com/customization/builds/verifiable_builds/),
+  so nothing in our repositories can change what is compiled. netavark and aardvark-dns are built
+  from the upstream tag with the crates pinned in upstream's `Cargo.lock`; containers-common is
+  upstream's configuration files, unchanged. Where a release does not build for our targets
+  without a fix that upstream has already merged, that commit is applied as a patch, listed in the
+  repository and named in the release notes (so far: aardvark-dns v2.1.0).
 - **Built in public CI.** Releases are built only in GitHub Actions, never on a developer machine.
 - **Signed and attested.** Checksums and images are signed keyless with
   [cosign](https://github.com/sigstore/cosign) through GitHub OIDC, and every released file gets a
   GitHub build provenance attestation.
-- **Reproducible.** With the same Go and zig versions, anyone can rebuild bit-for-bit identical binaries.
+- **Reproducible.** With the same compiler and zig versions, anyone can rebuild bit-for-bit identical binaries.
 
 Each repository's README shows how to verify a binary or an image.
 

@@ -1,7 +1,8 @@
 # Contributing
 
 Thanks for helping out! This organization only maintains **build and release configuration** for
-community builds of Podman, Buildah and Skopeo. Changes to the tools themselves belong
+community builds of Podman, Buildah and Skopeo and of what they need at run time (netavark,
+aardvark-dns, containers-common). Changes to the tools themselves belong
 [upstream](https://github.com/podman-container-tools).
 
 These guidelines apply to everyone, whether a change is written by hand or with the help
@@ -16,7 +17,10 @@ and podman repositories have their own `CONTRIBUTING.md`, which takes precedence
 - Dependency updates (most are handled by Renovate).
 
 We don't accept patches to upstream source code, or changes that build from anything other than
-the unmodified upstream release. That rule is what makes our builds verifiable.
+the unmodified upstream release. That rule is what makes our builds verifiable. The one exception
+is a commit from upstream's main branch without which a release does not build for our targets:
+it is kept as a patch file that names the upstream commit, and the release notes say so
+(aardvark-dns, `hack/patches/`).
 
 ## How to contribute
 

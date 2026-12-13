@@ -1,9 +1,10 @@
 # Security Policy
 
-This organization builds and distributes community releases of Podman, Buildah and Skopeo.
+This organization builds and distributes community releases of Podman, Buildah and Skopeo, and of
+netavark, aardvark-dns and containers-common.
 It is **not** the upstream project, so where you report depends on what is affected.
 
-## Vulnerabilities in Podman, Buildah or Skopeo
+## Vulnerabilities in the tools
 
 If the issue is in the tools' source code, it affects official builds too. Report it to upstream
 following the [upstream Security and Disclosure Policy](https://github.com/podman-container-tools/container-libs/blob/main/SECURITY.md).
@@ -16,6 +17,7 @@ Report it to us if the issue is specific to our distribution, for example:
 - our build configuration, GitHub Actions workflows or release process,
 - the signing or attestation of our releases,
 - the base image or packaging of our container images, deb and rpm packages,
+- the APT and RPM repository or its `install.sh`,
 - a Go toolchain or dependency issue that only affects our builds.
 
 Please report it privately through
